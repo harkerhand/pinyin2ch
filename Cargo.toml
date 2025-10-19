@@ -1,0 +1,25 @@
+[package]
+name = "pinyin2ch"
+version = "0.1.0"
+edition = "2024"
+authors = ["harkerhand <harkerhand@outlook.com>"]
+description = "A Rust library for converting Chinese Pinyin to Chinese characters with various levels of detail."
+license = "MIT"
+repository = "https://github.com/harkerhand/pinyin2ch"
+keywords = ["pinyin", "chinese", "conversion", "language"]
+categories = ["text-processing"]
+
+[dependencies]
+pinyin = "0.10.0"
+
+
+[dev-dependencies]
+rand = "0.10.0-rc.0"
+
+
+[features]
+default = ["level1"]
+level1 = []
+level2 = []
+level3 = []
+full = ["level1", "level2", "level3"]
