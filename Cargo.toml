@@ -1,6 +1,6 @@
 [package]
 name = "pinyin2ch"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 authors = ["harkerhand <harkerhand@outlook.com>"]
 description = "A Rust library for converting Chinese Pinyin to Chinese characters with various levels of detail."
